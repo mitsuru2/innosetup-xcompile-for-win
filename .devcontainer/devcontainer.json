@@ -1,0 +1,11 @@
+{
+  "name": "innosetup-xcompile-for-win",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "context": ".."
+  },
+  "workspaceFolder": "/work",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/work,type=bind",
+  "remoteUser": "xclient",
+  "updateRemoteUserUID": true
+}
